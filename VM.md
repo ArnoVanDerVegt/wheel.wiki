@@ -21,10 +21,25 @@ Each command can have up to two parameters.
 | 14 | sets    | Set a string.                                               |
 | 15 | adds    | Add a string.                                               |
 
+There are four parameter types:
+
+| Type     | Value |
+| -------- | :---: |
+| Constant | 0     |
+| Global   | 1     |
+| Local    | 2     |
+| Pointer  | 3     |
+
+The combination of a command and two parameters can be stored in eight bits:
+
+| Bits:    | 8..5    | 4..3             | 2..1              |
+| :------: | :-----: | :--------------: | :---------------: |
+| Function | Command | First param type | Second param type |
+
 # Registers
 
 | Register | Offset |
-| -------- | ------ |
+| -------- | :----: |
 | stack    | 0      |
 | src      | 1      |
 | dest     | 2      |
