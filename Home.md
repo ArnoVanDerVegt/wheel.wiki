@@ -1,6 +1,7 @@
 Welcome to the wheel wiki!
 
 In this wiki the internals of Wheel will be explained.
+If you just want to use Wheel then [the wheel documentation](https://arnovandervegt.github.io/wheel/site/docs/index.html) is probably more helpful.
 
 ## Different devices
 Wheel can run in three different modes: a demo version [here on github](https://arnovandervegt.github.io/wheel/site/ide/ide.html), a NodeJS version and an electron version. To allow this to work the code is separated into three layers.
