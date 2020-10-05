@@ -38,25 +38,27 @@ The combination of a command and two parameters can be stored in eight bits:
 
 # Registers
 
-| Register | Offset |
-| -------- | :----: |
-| stack    | 0      |
-| src      | 1      |
-| dest     | 2      |
-| ptr      | 3      |
-| code     | 4      |
-| return   | 5      |
-| flags    | 6      |
-| range1   | 7      |
-| range2   | 8      |
+| Register | Offset | Function
+| -------- | :----: | ------------------------------------------------------------------- |
+| stack    | 0      | The stack pointer, used to address local variables.                 |
+| src      | 1      | The source register used to pass data to modules and to copy data.  |
+| dest     | 2      | The destination register, used to copy data.                        |
+| ptr      | 3      | The pointer register, used to address variables.                    |
+| code     | 4      | The code offset.                                                    |
+| return   | 5      | The return value.                                                   |
+| flags    | 6      | The flags to store the result of a comparison.                      |
+| range1   | 7      | The first range check register.                                     |
+| range2   | 8      | The second range check register.                                    |
 
 # Flags
 
-| Flag | Value |
-| ---- | ----- |
-| eq   |  1    |
-| neq  |  2    |
-| l    |  4    |
-| le   |  8    |
-| g    | 16    |
-| ge   | 32    |
+When two values are compared then the first six bits of the flags register will be given a value based on the following conditions:
+
+| Flag | Bit # | Value | Description      |
+| ---- | ----- | ----- | ---------------- |
+| eq   | 1     | 1     | Equal            |
+| neq  | 2     | 2     | Not equal        |
+| l    | 3     | 4     | Less             |
+| le   | 4     | 8     | Less or equal    |
+| g    | 5     | 16    | Greater          |
+| ge   | 6     | 32    | Greater or equal |
