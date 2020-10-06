@@ -3,6 +3,11 @@ The preprocessor loads the source and calls the tokenizer for each file.
 When a file is separated into tokens then the preprocessor parses the tokens to find and apply all meta commands. 
 This can result in a number of include files, each of these include files are then loaded and parsed by the preprocessor again.
 
+The entry point for the preprocessor is the _processFile_ function:
+```javascript
+preProcessor.processFile({filename: projectFilename, token: null}, 0, 0, this.filesProcessed.bind(this, 'Project name'));
+```
+
 ## Tokenizer
 The tokenizer separates the loaded source into tokens. 
 A token can be one or more lexemes. 
