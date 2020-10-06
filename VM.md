@@ -17,8 +17,8 @@ Each command can have up to two parameters.
 |  7 | sub     | Subtract a value                                            |
 |  8 | mul     | Multiply a value                                            |
 |  9 | div     | Divide a value                                              |
-| 10 | and     | Logic and a value                                           |
-| 11 | or      | Logic or a value                                            |
+| 10 | and     | Boolean and a value                                         |
+| 11 | or      | Boolean or a value                                          |
 | 12 | cmp     | Compare two values                                          |
 | 13 | setf    | Set a flag                                                  |
 | 14 | sets    | Set a string                                                |
