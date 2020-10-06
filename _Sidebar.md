@@ -7,6 +7,7 @@
     * [Compiling](https://github.com/ArnoVanDerVegt/wheel/wiki/Compiler#compiling)
     * [Optimization](https://github.com/ArnoVanDerVegt/wheel/wiki/Compiler#optimization)
   * [VM](https://github.com/ArnoVanDerVegt/wheel/wiki/VM)
+    * [Data](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#data)
     * [Commands](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#commands)
       * [call](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#call-command)
       * [ret](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#ret-command)
