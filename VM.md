@@ -75,6 +75,9 @@ jmpc 1, 40
 
 # Registers
 
+Registers are memory locations with a specific purpose.
+Wheel uses 9 registers which are the first 9 positions in the VM memory:
+
 | Register | Offset | Function
 | -------- | :----: | ------------------------------------------------------------------- |
 | stack    | 0      | The stack pointer, used to address local variables.                 |
