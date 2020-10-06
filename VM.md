@@ -8,21 +8,21 @@ Each command can have up to two parameters.
 |  # | Command | Description                                                 |
 | -- | --------------------------------------------------------------------- | ----------------------------------------------------------- |
 |  0 | [call](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#call-command)  | Call a procedure                                            |
-|  1 | ret     | Return from a procedure                                     |
-|  2 | copy    | Copy from the source register to the destination register   |
-|  3 | jmpc    | Jump conditional, based on the given flag value             |
-|  4 | mod     | Call a module                                               |
-|  5 | set     | Set a value                                                 |
-|  6 | add     | Add a value                                                 |
-|  7 | sub     | Subtract a value                                            |
-|  8 | mul     | Multiply a value                                            |
-|  9 | div     | Divide a value                                              |
-| 10 | and     | Boolean and a value                                         |
-| 11 | or      | Boolean or a value                                          |
-| 12 | cmp     | Compare two values                                          |
-| 13 | setf    | Set a flag                                                  |
-| 14 | sets    | Set a string                                                |
-| 15 | adds    | Add a string                                                |
+|  1 | [ret](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#ret-command)    | Return from a procedure                                     |
+|  2 | [copy](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#copy-command)  | Copy from the source register to the destination register   |
+|  3 | [jmpc](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#jmpc-command)  | Jump conditional, based on the given flag value             |
+|  4 | [mod](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#mod-command)    | Call a module                                               |
+|  5 | [set](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#set-command)    | Set a value                                                 |
+|  6 | [add](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#add-command)    | Add a value                                                 |                                              
+|  7 | [sub](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#sub-command)    | Subtract a value                                            |
+|  8 | [mul](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#mul-command)    | Multiply a value                                            |
+|  9 | [div](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#add-command)    | Divide a value                                              |
+| 10 | [and](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#and-command)    | Boolean and a value                                         |
+| 11 | [or](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#or-command)      | Boolean or a value                                          |
+| 12 | [cmp](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#cmp-command)    | Compare two values                                          |
+| 13 | [setf](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#setf-command)  | Set a flag                                                  |
+| 14 | [sets](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#sets-command)  | Set a string                                                |
+| 15 | [adds](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#adds-command)  | Add a string                                                |
 
 ## Command parameters
 
