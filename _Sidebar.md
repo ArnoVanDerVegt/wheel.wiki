@@ -18,5 +18,6 @@
       * [add](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#add-command)
       * [sub](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#sub-command)
       * [mul](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#mul-command)
+      * [div](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#div-command)
     * [Registers](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#registers)
     * [Flags](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#flags)
