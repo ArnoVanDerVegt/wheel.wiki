@@ -177,7 +177,8 @@ cmp [10], [stack + 34] ; Compare the value at global location 10 is with value a
 
 ### setf command
 The _setf_ command has two parameters. The first parameter is a memory value on the stack and the second parameter is a flag value which
-can contain zero or more flag bits.
+can contain zero or more flag bits. 
+Because the compiler only generates code to set a local (stack) value only this type of first parameter is supported.
 The following example sets the stack memory location to the value of the third flag bit:
 ```
 setf [stack + 3], 4 ; Set the stack memory location to the less flag value
