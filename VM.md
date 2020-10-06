@@ -6,8 +6,8 @@ The virtual machine has 16 commands.
 Each command can have up to two parameters.
 
 |  # | Command | Description                                                 |
-| -- | ------- | ----------------------------------------------------------- |
-|  0 | call    | Call a procedure                                            |
+| -- | --------------------------------------------------------------------- | ----------------------------------------------------------- |
+|  0 | [call](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#call-command)  | Call a procedure                                            |
 |  1 | ret     | Return from a procedure                                     |
 |  2 | copy    | Copy from the source register to the destination register   |
 |  3 | jmpc    | Jump conditional, based on the given flag value             |
