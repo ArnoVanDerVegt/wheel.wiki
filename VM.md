@@ -97,7 +97,7 @@ set [ptr + 6],    [stack + 4]  ; Copy the stack location to the pointer location
 ```
 
 ### add command
-The _add_ command has two parameters and adds the value of the second parameter to the value at the memory location of the first paremeter. The first parameter can be a global memory location, a location on the stack or a pointer location. The second parameter can be a constant, global memory location, stack or pointer location.
+The _add_ command has two parameters and adds the value of the second parameter to the value at the memory location of the first paremater. The first parameter can be a global memory location, a location on the stack or a pointer location. The second parameter can be a constant, global memory location, stack or pointer location.
 The following example shows _add_ commands with different parameters:
 ```
 add [3],          5            ; Adds 5 to the global memory location with offset 3
@@ -107,6 +107,19 @@ add [ptr + 6],    2            ; Adds 2 to a pointer location
 add [3],          [5]          ; Add the value of the global memory location 5 to the global location 3
 add [stack + 10], [ptr + 4]    ; Add the pointer value to the stack location
 add [ptr + 6],    [stack + 4]  ; Add the stack location to the pointer location
+```
+
+### sub command
+The _sub_ command has two parameters and subtracts the value of the second parameter from the value at the memory location of the first parameter. The first parameter can be a global memory location, a location on the stack or a pointer location. The second parameter can be a constant, global memory location, stack or pointer location.
+The following example shows _sub_ commands with different parameters:
+```
+sub [3],          5            ; Subtracts 5 from the global memory location with offset 3
+sub [stack + 10], 7            ; Subtracts 7 from the stack location
+sub [ptr + 6],    2            ; Subtracts 2 from a pointer location
+
+sub [3],          [5]          ; Subtract the value of the global memory location 5 from the global location 3
+sub [stack + 10], [ptr + 4]    ; Subtract the pointer value from the stack location
+sub [ptr + 6],    [stack + 4]  ; Subtract the stack location from the pointer location
 ```
 
 # Registers
