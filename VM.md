@@ -80,6 +80,19 @@ is the procedure within the module. Data is passed to a module by pointing the _
 mod 3, 5
 ```
 
+### set command
+The _set_ command sets a value in a memory location. It has two parameters. The first parameter can be a global memory location, a location on the stack or a pointer location. The second parameter can be a constant, global memory location, stack or pointer location.
+The following example shows _set_ commands with different parameters:
+```
+set [3],          5            ; Set a global memory location with offset 3 to 5
+set [stack + 10], 7            ; Set a stack location to 7
+set [ptr + 6],    2            ; Set a pointer location to 2
+
+set [3],          [5]          ; Copy the value of global memory location 5 to global location 3
+set [stack + 10], [ptr + 4]    ; Copy the pointer value to the stack location
+set [ptr + 6],    [stack + 4]  ; Copy the stack location to the pointer location
+```
+
 # Registers
 
 Registers are memory locations with a specific purpose.
