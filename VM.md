@@ -148,6 +148,20 @@ div [stack + 10], [ptr + 4]    ; Divide the stack location with the value at the
 div [ptr + 6],    [stack + 4]  ; Divide the pointer location with the value at the stack location
 ```
 
+### and command
+The _and_ command has two parameters and sets the value of at the memory location of the first parameter to the boolean *and* value of the first *and* second parameter values.
+The following example shows the _and_ command with two global values:
+```
+and [3], [5] ; The value at global location 3 is set to the value at location 3 and the value at location 5
+```
+
+### or command
+The _or_ command has two parameters and sets the value of at the memory location of the first parameter to the boolean *or* value of the first *or* second parameter values.
+The following example shows the _or_ command with two global values:
+```
+or [3], [5] ; The value at global location 3 is set to the value at location 3 and the value at location 5
+```
+
 # Registers
 
 Registers are memory locations with a specific purpose.
