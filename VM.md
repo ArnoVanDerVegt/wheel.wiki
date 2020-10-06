@@ -1,4 +1,4 @@
-## Commands
+# Commands
 The virtual machine has 16 commands. 
 Each command can have up to two parameters.
 
@@ -21,7 +21,7 @@ Each command can have up to two parameters.
 | 14 | sets    | Set a string.                                               |
 | 15 | adds    | Add a string.                                               |
 
-### Command parameters
+## Command parameters
 
 There are four parameter types:
 
@@ -38,7 +38,7 @@ The combination of a command and two parameters can be stored in eight bits:
 | :------: | :-----: | :--------------: | :---------------: |
 | Function | Command | First param type | Second param type |
 
-#### call command
+### call command
 The _call_ command has two parameters. The first parameter is the offset in the code, the second is the current stack usage.
 When a call is made then the value of the _stack_ register and the _code_ register values are saved on the stack.
 The next example calls a procedure at command 45 and adds 5 to the _stack_ register:
@@ -46,7 +46,7 @@ The next example calls a procedure at command 45 and adds 5 to the _stack_ regis
 call 56, 5
 ```
 
-#### ret command
+### ret command
 The _ret_ command has a single parameter, the value of the parameter is stored in the _ret_ register.
 
 Some module calls, for example the _round_ function in the _math_ module set the _return_ register. 
@@ -56,7 +56,7 @@ This example sets the _return_ register to 45:
 ret 45
 ```
 
-#### copy command
+### copy command
 The _copy_ command has two parameters but the first one is ignored. 
 The second parameter is the number of values which have to be copies.
 The _copy_ command copies from the address set in the _src_ register to the address set in the _dest_ register.
@@ -65,7 +65,7 @@ The following code copies 10 values:
 copy 0, 10
 ```
 
-#### jmpc command
+### jmpc command
 The _jmpc_ command jumps if a given flag condition is met. It has two parameters, the first parameter is the flags which have to be set and
 the next parameter is the address to jump to.
 In the following code a jump is done if the _equal_ flag is set:
@@ -73,7 +73,7 @@ In the following code a jump is done if the _equal_ flag is set:
 jmpc 1, 40
 ```
 
-## Registers
+# Registers
 
 | Register | Offset | Function
 | -------- | :----: | ------------------------------------------------------------------- |
@@ -87,7 +87,7 @@ jmpc 1, 40
 | range1   | 7      | The first range check register.                                     |
 | range2   | 8      | The second range check register.                                    |
 
-## Flags
+# Flags
 
 When two values are compared then the first six bits of the flags register will be given a value based on the following conditions:
 
