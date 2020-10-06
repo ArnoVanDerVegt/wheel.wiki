@@ -1,4 +1,4 @@
-![Wheel](https://arnovandervegt.github.io/wheel/assets/icons/png/128x128.png)
+![Wheel](https://arnovandervegt.github.io/wheel/assets/icons/png/64x64.png)
 
   * [Home](https://github.com/ArnoVanDerVegt/wheel/wiki)
   * [Compiler](https://github.com/ArnoVanDerVegt/wheel/wiki/Compiler)
