@@ -16,5 +16,6 @@
       * [mod](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#mod-command)
       * [set](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#set-command)
       * [add](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#add-command)
+      * [sub](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#sub-command)
     * [Registers](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#registers)
     * [Flags](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#flags)
