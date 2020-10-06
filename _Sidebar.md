@@ -12,5 +12,6 @@
       * [ret](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#ret-command)
       * [copy](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#copy-command)
       * [jmpc](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#jmpc-command)
+      * [mod](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#mod-command)
     * [Registers](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#registers)
     * [Flags](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#flags)
