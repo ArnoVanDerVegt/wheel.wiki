@@ -78,7 +78,9 @@ jmpc 1, 40
 
 ### mod command
 The _mod_ command calls a procedure in a module. This command has two parameters, the first parameter is the module and the second parameter
-is the procedure within the module. Data is passed to a module by pointing the _src_ register to a block of data which you want to pass to the module. The following example code calls the fifth procedure of the third module:
+is the procedure within the module. Data is passed to a module by pointing the _src_ register to a block of data which you want to pass to the 
+module. The current version of the compiler only accepts constant parameter values.
+The following example code calls the fifth procedure of the third module:
 ```
 mod 3, 5
 ```
