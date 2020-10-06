@@ -175,6 +175,14 @@ The following example compares two values.
 cmp [10], [stack + 34] ; Compare the value at global location 10 is with value at the stack location 34
 ```
 
+### setf command
+The _setf_ command has two parameters. The first parameter is a memory value on the stack and the second parameter is a flag value which
+can contain zero or more flag bits.
+The following example sets the stack memory location to the value of the third flag bit:
+```
+setf [stack + 3], 4 ; Set the stack memory location to the less flag value
+```
+
 # Registers
 
 Registers are memory locations with a specific purpose.
