@@ -168,7 +168,7 @@ or [3], [5] ; The value at global location 3 is set to the value at location 3 a
 The _cmp_ command has two parameters and compares the parameter values with each other and stores the results in the _flags_ register.
 The resulting flags are: eq (equal), neq (not equal), l (less), le (less or equal), g (greater), ge (greater or equal).
  See [flags](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#flags). 
-Based on the compare result a conditional [jump](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#jmp-command) can be executed.
+Based on the compare result a conditional [jump](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#jmpc-command) can be executed.
 
 The following example compares two values.
 ```
