@@ -27,12 +27,11 @@ Boolean and math expressions are compiled to a tree structure first.
 Constant expressions are optimized before the tree is converted to VM code. 
 For example the expression `4 * 5` will be replaced with `20`.
 
-## Two passes
-The compilation process has two passes. 
-In the first pass a database is built with a reference count, this pass does not output any code. 
-The second pass generates code but only for the procedures which are actually called.
-
 ## Optimization
 When a command is added to the program it's checked against the last command(s) in the program for optimization.
 For example, if the last command is: `add [10], 5` and the command which is added is: `add [10], 9`
 then no new command will be added and the existing command will be changed to: `add [10], 14`.
+
+The compilation process has two passes. 
+In the first pass a database is built with a reference count, this pass does not output any code. 
+The second pass generates code but only for the procedures which are actually called.
