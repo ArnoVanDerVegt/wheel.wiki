@@ -122,6 +122,19 @@ sub [stack + 10], [ptr + 4]    ; Subtract the pointer value from the stack locat
 sub [ptr + 6],    [stack + 4]  ; Subtract the stack location from the pointer location
 ```
 
+### mul command
+The _mul_ command has two parameters and multiplies the value of the second parameter with the value at the memory location of the first parameter. The first parameter can be a global memory location, a location on the stack or a pointer location. The second parameter can be a constant, global memory location, stack or pointer location.
+The following example shows _mul_ commands with different parameters:
+```
+mul [3],          5            ; Multiply the global memory location with offset 3 with 5
+mul [stack + 10], 7            ; Multiply the stack location with 7
+mul [ptr + 6],    2            ; Multiply the pointer location with 2
+
+mul [3],          [5]          ; Multiply the global memory location 3 with the value at memory location 5
+mul [stack + 10], [ptr + 4]    ; Multiply the stack location with the value at the pointer location
+mul [ptr + 6],    [stack + 4]  ; Multiply the pointer location with the value at the stack location
+```
+
 # Registers
 
 Registers are memory locations with a specific purpose.
