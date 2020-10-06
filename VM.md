@@ -135,6 +135,19 @@ mul [stack + 10], [ptr + 4]    ; Multiply the stack location with the value at t
 mul [ptr + 6],    [stack + 4]  ; Multiply the pointer location with the value at the stack location
 ```
 
+### div command
+The _div_ command has two parameters and divides the value at the memory location of the first parameter with the value of the second parameter. The first parameter can be a global memory location, a location on the stack or a pointer location. The second parameter can be a constant, global memory location, stack or pointer location.
+The following example shows _div_ commands with different parameters:
+```
+div [3],          5            ; Divide the global memory location with offset 3 with 5
+div [stack + 10], 7            ; Divide the stack location with 7
+div [ptr + 6],    2            ; Divide the pointer location with 2
+
+div [3],          [5]          ; Divide the global memory location 3 with the value at memory location 5
+div [stack + 10], [ptr + 4]    ; Divide the stack location with the value at the pointer location
+div [ptr + 6],    [stack + 4]  ; Divide the pointer location with the value at the stack location
+```
+
 # Registers
 
 Registers are memory locations with a specific purpose.
