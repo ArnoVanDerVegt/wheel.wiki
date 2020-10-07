@@ -45,13 +45,13 @@ const THIS_IS_A_CONSTANT = 1;
 ## Javascript
 
 ### Semi colon
-Statements should be terminated with a semi colon.
+- Statements should be terminated with a semi colon.
 ```javascript
 someVariable = 15; // This statement is terminated by a semi colon.
 ```
 
 ### String
-Strings use a single quote character.
+- Strings use a single quote character.
 ```javascript
 let example = 'This is a string with single quotes.';
 ```
