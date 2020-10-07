@@ -1,8 +1,11 @@
 # Data
-The Wheel virtual machine only uses a number type. All strings are numeric indices which point to an offset in a string list.
+The 
+[Wheel virtual machine](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/vm/VM.js)
+only uses a number type. All strings are numeric indices which point to an offset in a string list.
 
 # Commands
-The virtual machine has 16 commands. 
+The virtual machine has 16 
+[commands](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/program/commands.js). 
 Each command can have up to two parameters.
 
 |  # | Command | Description                                                 |
