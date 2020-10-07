@@ -9,7 +9,9 @@ preProcessor.processFile({filename: projectFilename, token: null}, 0, 0, this.fi
 ```
 
 ## Tokenizer
-The tokenizer separates the loaded source into tokens. 
+The 
+[tokenizer](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/compiler/tokenizer/tokenizer.js) 
+separates the loaded source into tokens. 
 A token can be one or more lexemes. 
 For the lexemes `for`, `if`, `while` are `keyword` tokens. 
 Information about the position and file is stored with the token. 
