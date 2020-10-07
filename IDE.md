@@ -21,7 +21,7 @@ The _dispatcher_ is a special kind of _emitter_.
 There are also a lot of classes which are emitters, for example the _SettingsState_ class. 
 This class emits a message if a settings is changed.
 
-# Layers and dialogs
+# Dialogs
 All screen components live in a layer. 
 The screen layer is the first layer, where _uiId_ equals 1.
 All components which can have a tab focus have a _uiId_. 
