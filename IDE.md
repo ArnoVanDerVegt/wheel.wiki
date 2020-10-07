@@ -113,3 +113,23 @@ Only one of these editors is visible.
 
 The base class for all editors is _Editor_ in the file
 [js/frontend/ide/editor/editors/Editor.js](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/ide/editor/editors/Editor.js).
+
+The following tree shows the hierarchy of the editor classes:
+```
+──┬ Editor                    This class handles:
+  │                             * The state of all editors
+  │                             * Events to open files, close files and create files
+  │
+  └──┬ Editors                This class has the following:
+     │                          * A wrapper div for all editors
+     │                          * Code to create a new Editor sub class instance based on the file extension
+     │                          * Image loader
+     │                          * Sound load
+     │
+     ├─── home/HomeScreen     The home screen is always created but only visible if there are no editors open
+    ...
+     ├─── form/FormEditor     The same class can exist as multiple instances for different files
+     ├─── form/FormEditor    
+     └─── text/WheelEditor   
+
+```
