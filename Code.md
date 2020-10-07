@@ -1,3 +1,5 @@
+This pages describes the Wheel code style and naming conventions.
+
 # Naming conventions
 
 ## Files and directories
@@ -23,7 +25,8 @@ class ThisIsAnExampleClass {
 - Variables use camelCase and start with a lowercase
 - If a variable is a private field in a class then it starts with an underscore
 ```javascript 
-let myVariable = 14
+let myVariable = 14;
+
 class ExampleClass {
     constructor(opts) {
         this._privateField = 'Some value';    
@@ -40,6 +43,18 @@ const THIS_IS_A_CONSTANT = 1;
 # Code style
 
 ## Javascript
+
+### Semi colon
+Statements should be terminated with a semi colon.
+```javascript
+someVariable = 15; // This statement is terminated by a semi colon.
+```
+
+### String
+Strings use a single quote character.
+```javascript
+let example = 'This is a string with single quotes.';
+```
 
 ### Brackets
 - Brackets are used Egyptian style
@@ -58,6 +73,19 @@ if (condition) {
 - Comments start with an uppercase
 ```javascript
 // This comment starts with an uppercase...
+```
+
+### Parentheses
+- A parentheses follows the function name immediately 
+```javascript
+function getOutputPath() {};
+```
+
+### Variable assignment alignment
+- When multiple lines contain variable assignments then the "=" character is aligned
+```javascript
+someVariable    = 14;
+anotherVariable = 'This is a string';
 ```
 
 ### Last line
