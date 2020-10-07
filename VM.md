@@ -3,6 +3,9 @@ The
 [Wheel virtual machine](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/vm/VM.js)
 only uses a number type. All strings are numeric indices which point to an offset in a string list.
 
+The [VMData](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/vm/VMData.js) class 
+contains register, heap and string data. 
+
 # Commands
 The virtual machine has 16 
 [commands](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/program/commands.js). 
