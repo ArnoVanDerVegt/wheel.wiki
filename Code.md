@@ -88,6 +88,17 @@ someVariable    = 14;
 anotherVariable = 'This is a string';
 ```
 
+### Object declaration
+- When an object is declared on multiple lines then the property values are aligned
+- An object should not have a dangling last comma
+- If it's an object declaration then the first property should have an indention of eight spaces
+```javascript
+let someObject = {
+        numberProp:        16,
+        thisIsAStringProp: 'The value of a string property'
+    };
+```
+
 ### Last line
 - A file should end with an empty line
 
