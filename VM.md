@@ -184,6 +184,25 @@ The following example sets the stack memory location to the value of the third f
 setf [stack + 3], 4 ; Set the stack memory location to the less flag value
 ```
 
+### sets command
+The _sets_ command has two parameters. With this command the value of a string can be assigned to another string.
+The first parameter is the index of the string of which the value will be changed, the second parameter is the index of the value string. 
+The following example assigns a string value.
+```
+; The global memory value at offset 3 contains a string index. 
+; The string at this index is assigned the string value which is stored at offset 4 in the string list.
+sets [3], 4 
+```
+
+### adds command
+The _adds_ command has two parameters and adds one string value to another string variable.
+The following example adds a string to a string variable.
+```
+; Add the string which is stored at the memory offset 3 points to to the string 
+; which is stored at offset 2.
+adds 2, [3] 
+```
+
 # Registers
 
 Registers are memory locations with a specific purpose.
