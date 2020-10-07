@@ -90,7 +90,7 @@ This allows the IDE to run in electron as well as in a browser.
 The communication is done through an abstraction layer, a [data provider](https://github.com/ArnoVanDerVegt/wheel/wiki/IDE#frontendbackend-communication).
 
 The [demo version](https://arnovandervegt.github.io/wheel/site/ide/ide.html) in the browser uses the web version
-of the [Powered Up library](https://github.com/nathankellenicki/node-poweredup). The NodeJs version uses de same
+of the [Powered Up library](https://github.com/nathankellenicki/node-poweredup). The NodeJS version uses de same
 library but it's running in a server and the data provides communicates through HTTP. 
 The electron uses the library but makes direct calls.
 
@@ -110,7 +110,7 @@ A data provider is acquired by a call to the _getDataProvider_ function declared
 
 When the electron version is active then an instance of _ElectronDataProvider_ 
 ([js/frontend/lib/dataprovider/ElectronDataProvider.js](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/lib/dataprovider/ElectronDataProvider.js)) is returned.
-If the NodeJs or browser version is active then an instance of the _HttpDataProvider_ 
+If the NodeJS or browser version is active then an instance of the _HttpDataProvider_ 
 ([js/frontend/lib/dataprovider/HttpDataProvider.js](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/lib/dataprovider/HttpDataProvider.js)) class is returned.
 
 In the data provider there are routes which are either accessed through HTTP or called immediately.
