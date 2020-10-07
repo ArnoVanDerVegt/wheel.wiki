@@ -1,6 +1,9 @@
 ![Wheel](https://arnovandervegt.github.io/wheel/assets/icons/png/64x64.png)
 
   * [Home](https://github.com/ArnoVanDerVegt/wheel/wiki)
+  * [NPM and tools](https://github.com/ArnoVanDerVegt/wheel/wiki/NPM-commands-and-tools)
+    * [NPM](https://github.com/ArnoVanDerVegt/wheel/wiki/NPM-commands-and-tools#npm)
+    * [Tools](https://github.com/ArnoVanDerVegt/wheel/wiki/NPM-commands-and-tools#tools)
   * [Code](https://github.com/ArnoVanDerVegt/wheel/wiki/Code)
     * [Naming conventions](https://github.com/ArnoVanDerVegt/wheel/wiki/Code#naming-conventions)
     * [Code style](https://github.com/ArnoVanDerVegt/wheel/wiki/Code#code-style)
