@@ -55,3 +55,20 @@ The callback will be called when the data is received and has a single `data` pa
 onData: function(data) {}
 ```
 
+## Devices
+
+### The frontend
+For both the _EV3_ and _Powered Up_ devices the state of the device is represented in a sub class of the _BasicDeviceState_ class which is located in the 
+([js/frontend/vm/BasicDeviceState.js](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/vm/BasicDeviceState.js)) file.
+
+The _EV3State_ class ([js/frontend/vm/ev3/EV3State.js](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/vm/ev3/EV3State.js)) and the _Powered Up_ class ([js/frontend/vm/poweredup/PoweredUpState.js](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/vm/poweredup/PoweredUpState.js)) communicate to the backend through a data provider. 
+These classes do not communicate directly with the devices.
+This allows the IDE to run in electron as well as in a browser.
+
+The communication is done through an abstraction layer, a [data provider](https://github.com/ArnoVanDerVegt/wheel/wiki/IDE#frontendbackend-communication).
+
+The [demo version](https://arnovandervegt.github.io/wheel/site/ide/ide.html) in the browser uses the web version
+of the [Powered Up library](https://github.com/nathankellenicki/node-poweredup). The NodeJs version uses de same
+library but it's running in a server and the data provides communicates through HTTP. 
+The electron uses the library but makes direct calls.
+
