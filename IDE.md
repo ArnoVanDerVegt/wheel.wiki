@@ -72,3 +72,12 @@ of the [Powered Up library](https://github.com/nathankellenicki/node-poweredup).
 library but it's running in a server and the data provides communicates through HTTP. 
 The electron uses the library but makes direct calls.
 
+Separate devices are represented as _layers_ with the device state class. 
+The base class for a layer is _BasicLayerState_ located in the file 
+[js/frontend/vm/BasicLayerState.js](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/vm/BasicLayerState.js).
+
+For _EV3_ devices, each layer represents either the primary device or for layers higher than one it represents a daisy chained device. The maximum number of _EV3_ devices is four.
+
+For _Powered Up_ devices, each layer represents a specific device which also has to be connected separately.
+The number of _Powered Up_ devices which can be connected is currently eight.
+
