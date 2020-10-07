@@ -44,6 +44,9 @@ const THIS_IS_A_CONSTANT = 1;
 
 ## Javascript
 
+### Blank lines
+- Functions should not contain blank lines.
+
 ### Semi colon
 - Statements should be terminated with a semi colon.
 ```javascript
