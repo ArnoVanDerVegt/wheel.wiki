@@ -2,9 +2,12 @@ This page describes the structure of the IDE.
 
 ## Dispatcher and emitters
 To decouple different components, a global dispatcher is used. 
-For example, when an error occurs in the compiler, then a message is dispatched.
+For example, when an error occurs in the compiler, 
+then [a message is dispatched](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/compiler/resources/TextResource.js#L17).
 The compiler has does not know anything about the console and the console does not know anything about the compiler.
-The console listens to messages from the dispatcher and when a for the console a relevant message comes in then it's handled there. 
+The 
+[console listens to messages](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/ide/console/Console.js#L27) 
+from the dispatcher and when a for the console a relevant message comes in then it's handled there. 
 
 The following code shows how a component starts listening to messages:
 ```javascript
@@ -33,7 +36,7 @@ When the popup is closed then the last _uiId_ popped from the stack and is activ
 All components with that uiId can receive tab focus again.
 This ensures that components which are not on the active dialog can not receive tab focus.
 
-An instance from the _UIState_ class is passed to every component.
+An instance from the [UIState](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/lib/UIState.js) class is passed to every component.
 The component listens to an event which is triggered if the _uiId_ changes:
 ```javascript
 this._onGlobalUIId  = ui.addEventListener('Global.UIId', this, this.onGlobalUIId);
@@ -41,7 +44,8 @@ this._onGlobalUIId  = ui.addEventListener('Global.UIId', this, this.onGlobalUIId
 
 ## Frontend/backend communication
 When the frontend needs information or data from the backend for example to connect to a device or retrieve a file then this is done through
-a `dataProvider`. To get a `dataProvider`, the `getDataProvider` function is used. The `dataProvider` is a dependency which has different implementations for electron, the browser and the demo website.
+a [data provider](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/lib/dataprovider/dataProvider.js). 
+To get a _data provider_, the _getDataProvider_ function is used. The _data provider_ is a dependency which has different implementations for electron, the browser and the demo website.
 
 All dataproviders have a _getData_ function:
 
