@@ -22,7 +22,7 @@ class ThisIsAnExampleClass {
 ```
 
 ### Variables
-- Variables use camelCase and start with a lowercase
+- Variables use camelcase and start with a lowercase
 - If a variable is a private field in a class then it starts with an underscore
 ```javascript 
 let myVariable = 14;
@@ -46,6 +46,24 @@ const THIS_IS_A_CONSTANT = 1;
 for (let y = 0; y < 10; y++) {
     for (let x = 0; x < 10; x++) {
     }
+}
+```
+
+## CSS
+
+### Classnames
+- Classnames are written in lowercase separated by hyphens ([kebab case](https://en.wiktionary.org/wiki/kebab_case)) 
+```css
+.resource-wrapper {
+    float: left;
+}
+```
+
+### IDs
+- IDs use camelcase and start with a lowercase.
+```css
+#rootContainer {
+    float: left;
 }
 ```
 
