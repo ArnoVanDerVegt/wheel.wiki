@@ -33,7 +33,9 @@ Constant expressions are optimized before the tree is converted to VM code.
 For example the expression `4 * 5` will be replaced with `20`.
 
 ## Optimization
-When a command is added to the program it's checked against the last command(s) in the program for optimization.
+When a command is added to the 
+[program](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/program/Program.js) 
+it's checked against the last command(s) in the program for optimization.
 For example, if the last command is: `add [10], 5` and the command which is added is: `add [10], 9`
 then no new command will be added and the existing command will be changed to: `add [10], 14`.
 
