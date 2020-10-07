@@ -40,6 +40,15 @@ class ExampleClass {
 const THIS_IS_A_CONSTANT = 1;
 ```
 
+### Counters
+- In loops, simple counter variables like _i_, _j_, _k_ or _x_, _y_, _z_ are used.
+```javascript 
+for (let y = 0; y < 10; y++) {
+    for (let x = 0; x < 10; x++) {
+    }
+}
+```
+
 # Code style
 
 ## Javascript
@@ -100,6 +109,15 @@ let someObject = {
         numberProp:        16,
         thisIsAStringProp: 'The value of a string property'
     };
+```
+
+### Fluent
+- It is preferred to use fluent interfaces when possible
+- The first call is made on the next line of the context with each consecutive call on the next line
+```javascript  
+this
+    .doSomething()
+    .doAnotherThing();
 ```
 
 ### Last line
