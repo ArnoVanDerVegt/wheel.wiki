@@ -25,14 +25,17 @@ There are also a lot of classes which are emitters, for example the _SettingsSta
 This class emits a message if a settings is changed.
 
 ## Dialogs
+The base class for all dialogs is _Dialog_ which can be found in the file
+[js/frontend/lib/components/Dialog.js](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/lib/components/Dialog.js).
+
 All screen components live in a layer. 
 The screen layer is the first layer, where _uiId_ equals 1.
 All components which can have a tab focus have a _uiId_. 
 
-If a popup is shown then a different _uiId_ is activated. 
+If a dialog is shown then a different _uiId_ is activated. 
 A _uiId_ is pushed to a stack, the highest value on the stack is the active component layer.
 All components which don't have the same _uiId_ as the popup are disabled. 
-When the popup is closed then the last _uiId_ popped from the stack and is activated again. 
+When the dialog is closed then the last _uiId_ popped from the stack and is activated again. 
 All components with that uiId can receive tab focus again.
 This ensures that components which are not on the active dialog can not receive tab focus.
 
@@ -41,6 +44,9 @@ The component listens to an event which is triggered if the _uiId_ changes:
 ```javascript
 this._onGlobalUIId  = ui.addEventListener('Global.UIId', this, this.onGlobalUIId);
 ```
+
+The dom nodes of a dialog are only attached to the document while the dialog is visible.
+Once the dialog is hidden again the dom nodes of the dialog are removed from the document.
 
 ## Frontend/backend communication
 When the frontend needs information or data from the backend for example to connect to a device or retrieve a file then this is done through
