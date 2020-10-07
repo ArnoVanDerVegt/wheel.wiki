@@ -1,5 +1,6 @@
+<h2 align="center">
 ![Wheel](https://arnovandervegt.github.io/wheel/assets/icons/png/64x64.png)
-
+</h2>
   * [Home](https://github.com/ArnoVanDerVegt/wheel/wiki)
   * [NPM and tools](https://github.com/ArnoVanDerVegt/wheel/wiki/NPM-commands-and-tools)
     * [NPM](https://github.com/ArnoVanDerVegt/wheel/wiki/NPM-commands-and-tools#npm)
