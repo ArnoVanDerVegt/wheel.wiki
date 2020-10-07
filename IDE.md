@@ -105,7 +105,15 @@ Because the [demo version](https://arnovandervegt.github.io/wheel/site/ide/ide.h
 
 ## Editors
 
-Wheel has a number of different editors, for example: a source editor, an image editor, a form editor, etc..
+Wheel has a number of different editors:
+- [Form editor](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/ide/editor/editors/form/FormEditor.js)
+- [Image editor](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/ide/editor/editors/image/ImageEditor.js)
+- [Image viewer](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/ide/editor/editors/imageviewer/ImageViewer.js)
+- [Sound editor](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/ide/editor/editors/sound/SoundEditor.js)
+- [Wheel editor](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/ide/editor/editors/text/WheelEditor.js)
+- [Text editor](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/ide/editor/editors/text/TextEditor.js)
+- [VM Viewer](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/ide/editor/editors/text/VMViewer.js)
+- [LML Editor](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/ide/editor/editors/text/LmsEditor.js)
 
 The IDE has a main wrapper div which contains the editors.
 Each time a file is opened a new child div with an editor is added to the main wrapper.
