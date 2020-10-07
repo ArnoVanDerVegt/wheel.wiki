@@ -12,7 +12,7 @@
      * [JavaScript](https://github.com/ArnoVanDerVegt/wheel/wiki/Directory-structure#javaScript-directory-structure)
   * [IDE](https://github.com/ArnoVanDerVegt/wheel/wiki/IDE)
     * [Dispatcher, emitters](https://github.com/ArnoVanDerVegt/wheel/wiki/IDE#dispatcher-and-emitters)
-    * [Layers and dialogs](https://github.com/ArnoVanDerVegt/wheel/wiki/IDE#layers-and-dialogs)
+    * [Dialogs](https://github.com/ArnoVanDerVegt/wheel/wiki/IDE#dialogs)
   * [Compiler](https://github.com/ArnoVanDerVegt/wheel/wiki/Compiler)
     * [PreProcessor](https://github.com/ArnoVanDerVegt/wheel/wiki/Compiler#preprocessor)
     * [Syntax validation](https://github.com/ArnoVanDerVegt/wheel/wiki/Compiler#syntax-validation)
