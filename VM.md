@@ -232,3 +232,6 @@ When two values are compared then the first six bits of the flags register will 
 | le   | 4     | 8     | Less or equal    |
 | g    | 5     | 16    | Greater          |
 | ge   | 6     | 32    | Greater or equal |
+
+The flags will be set when the [cmp command](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#cmp-command) is executed. 
+
