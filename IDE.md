@@ -84,10 +84,17 @@ The number of _Powered Up_ devices which can be connected is currently eight.
 ### The backend
 The backend is accessed through a _data provider_. 
 A data provider is acquired by a call to the _getDataProvider_ function declared in the file 
-([js/frontend/lib/dataprovider/dataProvider.js](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/lib/dataprovider/dataProvider.js)).
+[js/frontend/lib/dataprovider/dataProvider.js](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/lib/dataprovider/dataProvider.js).
 
 When the electron version is active then an instance of _ElectronDataProvider_ 
 ([js/frontend/lib/dataprovider/ElectronDataProvider.js](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/lib/dataprovider/ElectronDataProvider.js)) is returned.
 If the NodeJs or browser version is active then an instance of the _HttpDataProvider_ 
 ([js/frontend/lib/dataprovider/HttpDataProvider.js](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/lib/dataprovider/HttpDataProvider.js)) class is returned.
 
+In the data provider there are routes which are either accessed through HTTP or called immediately.
+
+Since the HTTP calls are asynchronous the _direct_ calls are also made asynchronous.
+This is done to prevent a [leaky abstraction](https://en.wikipedia.org/wiki/Leaky_abstraction). 
+By making the direct calls asynchronous it is ensured that the all implementations of the data provider behave the same way.
+
+Because the [demo version](https://arnovandervegt.github.io/wheel/site/ide/ide.html) does not have an actual server or electron backend it uses a virtual file system which is extended by local storage for custom files.
