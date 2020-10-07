@@ -14,19 +14,3 @@ Some code like constant declarations and some device code is shared between the 
 
 ### Frontend
 The frontend code contains the presentation layer which shows up on the screen.
-
-## Frontend/backend communication
-When the frontend needs information or data from the backend for example to connect to a device or retrieve a file then this is done through
-a `dataProvider`. To get a `dataProvider`, the `getDataProvider` function is used. The `dataProvider` is a dependency which has different implementations for electron, the browser and the demo website.
-
-All dataproviders have a _getData_ function:
-
-```javascript
-getData: function(method, uri, params, callback) {}
-```
-The method can be _post_ or _get_ and the _uri_ is a path string. The `params` parameter is an object with keys/values. 
-The callback will be called when the data is received and has a single `data` parameter:
-
-```javascript
-onData: function(data) {}
-```
