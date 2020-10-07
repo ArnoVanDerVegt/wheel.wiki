@@ -4,7 +4,7 @@ This page describes the structure of the IDE.
 To decouple different components, a global dispatcher is used. 
 For example, when an error occurs in the compiler, then a message is dispatched.
 The compiler has does not know anything about the console and the console does not know anything about the compiler.
-The console listens to messages and when a for the console a relevant message comes in then it's handled there. 
+The console listens to messages from the dispatcher and when a for the console a relevant message comes in then it's handled there. 
 
 The following code shows how a component starts listening to messages:
 ```javascript
