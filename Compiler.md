@@ -16,7 +16,10 @@ Information about the position and file is stored with the token.
 This information can be used by the compiler for error messages and can be used by the IDE for code hints.
 
 ## Syntax validation
-After all files are loaded and tokenized the syntax is validated. The syntax validator checks if every lexeme is followed by a valid lexeme.
+After all files are loaded and tokenized the syntax is validated. 
+The 
+[syntax validator](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/compiler/syntax/SyntaxValidator.js)
+checks if every lexeme is followed by a valid lexeme.
 
 ## Namespaces
 If the syntax is correct then the next step is to compile a list of namespaces and apply a namespace prefix to all found namespaced identifiers.
