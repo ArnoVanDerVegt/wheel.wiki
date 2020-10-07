@@ -13,6 +13,7 @@
   * [IDE](https://github.com/ArnoVanDerVegt/wheel/wiki/IDE)
     * [Dispatcher, emitters](https://github.com/ArnoVanDerVegt/wheel/wiki/IDE#dispatcher-and-emitters)
     * [Dialogs](https://github.com/ArnoVanDerVegt/wheel/wiki/IDE#dialogs)
+    * [Frontend/backend communication](https://github.com/ArnoVanDerVegt/wheel/wiki/IDE#frontendbackend-communication)
   * [Compiler](https://github.com/ArnoVanDerVegt/wheel/wiki/Compiler)
     * [PreProcessor](https://github.com/ArnoVanDerVegt/wheel/wiki/Compiler#preprocessor)
     * [Syntax validation](https://github.com/ArnoVanDerVegt/wheel/wiki/Compiler#syntax-validation)
