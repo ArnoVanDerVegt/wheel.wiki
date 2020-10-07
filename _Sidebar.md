@@ -11,7 +11,7 @@
      * [Root](https://github.com/ArnoVanDerVegt/wheel/wiki/Directory-structure#root-directory-structure)
      * [JavaScript](https://github.com/ArnoVanDerVegt/wheel/wiki/Directory-structure#javaScript-directory-structure)
   * [IDE](https://github.com/ArnoVanDerVegt/wheel/wiki/IDE)
-    * [Dispatcher and emitters](https://github.com/ArnoVanDerVegt/wheel/wiki/IDE#dispatcher-and-emitters)
+    * [Dispatcher, emitters](https://github.com/ArnoVanDerVegt/wheel/wiki/IDE#dispatcher-and-emitters)
     * [Layers and dialogs](https://github.com/ArnoVanDerVegt/wheel/wiki/IDE#layers-and-dialogs)
   * [Compiler](https://github.com/ArnoVanDerVegt/wheel/wiki/Compiler)
     * [PreProcessor](https://github.com/ArnoVanDerVegt/wheel/wiki/Compiler#preprocessor)
