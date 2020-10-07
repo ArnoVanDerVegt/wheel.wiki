@@ -11,6 +11,7 @@
      * [Root](https://github.com/ArnoVanDerVegt/wheel/wiki/Directory-structure#root-directory-structure)
      * [JavaScript](https://github.com/ArnoVanDerVegt/wheel/wiki/Directory-structure#javaScript-directory-structure)
   * [IDE](https://github.com/ArnoVanDerVegt/wheel/wiki/IDE)
+    * [Electron, NodeJS or Browser](https://github.com/ArnoVanDerVegt/wheel/wiki/IDE#electron-nodejs-or-browser)
     * [Dispatcher, emitters](https://github.com/ArnoVanDerVegt/wheel/wiki/IDE#dispatcher-and-emitters)
     * [Dialogs](https://github.com/ArnoVanDerVegt/wheel/wiki/IDE#dialogs)
     * [Frontend/backend communication](https://github.com/ArnoVanDerVegt/wheel/wiki/IDE#frontendbackend-communication)
