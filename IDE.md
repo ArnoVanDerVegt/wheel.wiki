@@ -81,3 +81,13 @@ For _EV3_ devices, each layer represents either the primary device or for layers
 For _Powered Up_ devices, each layer represents a specific device which also has to be connected separately.
 The number of _Powered Up_ devices which can be connected is currently eight.
 
+### The backend
+The backend is accessed through a _data provider_. 
+A data provider is acquired by a call to the _getDataProvider_ function declared in the file 
+([js/frontend/lib/dataprovider/dataProvider.js](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/lib/dataprovider/dataProvider.js)).
+
+When the electron version is active then an instance of _ElectronDataProvider_ 
+([js/frontend/lib/dataprovider/ElectronDataProvider.js](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/lib/dataprovider/ElectronDataProvider.js)) is returned.
+If the NodeJs or browser version is active then an instance of the _HttpDataProvider_ 
+([js/frontend/lib/dataprovider/HttpDataProvider.js](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/lib/dataprovider/HttpDataProvider.js)) class is returned.
+
