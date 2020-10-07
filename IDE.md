@@ -102,3 +102,14 @@ This is done to prevent a [leaky abstraction](https://en.wikipedia.org/wiki/Leak
 By making the direct calls asynchronous it is ensured that the all implementations of the data provider behave the same way.
 
 Because the [demo version](https://arnovandervegt.github.io/wheel/site/ide/ide.html) does not have an actual server or electron backend it uses a virtual file system which is extended by local storage for custom files.
+
+## Editors
+
+Wheel has a number of different editors, for example: a source editor, an image editor, a form editor, etc..
+
+The IDE has a main wrapper div which contains the editors.
+Each time a file is opened a new child div with an editor is added to the main wrapper.
+Only one of these editors is visible.
+
+The base class for all editors is _Editor_ in the file
+[js/frontend/ide/editor/editors/Editor.js](https://github.com/ArnoVanDerVegt/wheel/blob/master/js/frontend/ide/editor/editors/Editor.js).
