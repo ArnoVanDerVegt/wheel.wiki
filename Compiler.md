@@ -98,3 +98,7 @@ The same compiled code but optimized looks like this:
 0007|0003 add     src,            stack
 0008|0004 mod     0,              1
 ```
+The first number of each line is the command number, the second number is a block id. 
+Commands which have the same block id can be combined by the optimizer. 
+Commands which have a different block id will not be combined by the optimizer because it would result in
+the removal of functionally necessary code.
