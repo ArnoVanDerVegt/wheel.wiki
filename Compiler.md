@@ -44,3 +44,57 @@ then no new command will be added and the existing command will be changed to: `
 The compilation process has two passes. 
 In the first pass a database is built with a reference count, this pass does not output any code. 
 The second pass generates code but only for the procedures which are actually called.
+
+The following piece of code is from a unit test. The number n1 is assigned a value, 
+the address of n1 is assigned to the pointer n. The value of n is assigned to n2, 
+this involves implicit [pointer](https://en.wikipedia.org/wiki/Pointer_(computer_programming)) dereferencing. 
+And in the last two lines the addr is called on n2 and the value is logged.
+```
+proc main()
+    number ^n
+    number n1, n2
+    n1 = 719
+    n = @n1
+    n2 = n
+    addr n2
+    mod 0, 1
+end
+```
+The unoptimized output of this code is:
+```
+0000|0000 set     [stack + 3],    719
+0001|0000 set     ptr,            stack
+0002|0000 add     ptr,            3
+0003|0000 set     [stack + 3],    [ptr + 0]
+0004|0000 set     ptr,            1
+0005|0000 add     ptr,            stack
+0006|0000 set     [ptr + 0],      [stack + 3]
+0007|0001 set     ptr,            1
+0008|0001 add     ptr,            stack
+0009|0001 set     [stack + 3],    ptr
+0010|0001 set     ptr,            0
+0011|0001 add     ptr,            stack
+0012|0001 set     [ptr + 0],      [stack + 3]
+0013|0002 set     ptr,            0
+0014|0002 add     ptr,            stack
+0015|0002 set     ptr,            [ptr + 0]
+0016|0002 set     [stack + 3],    [ptr + 0]
+0017|0002 set     ptr,            2
+0018|0002 add     ptr,            stack
+0019|0002 set     [ptr + 0],      [stack + 3]
+0020|0003 set     src,            2
+0021|0003 add     src,            stack
+0022|0004 mod     0,              
+```
+The same compiled code but optimized looks like this:
+```
+0000|0000 set     [stack + 1],    719
+0001|0001 set     ptr,            1
+0002|0001 add     ptr,            stack
+0003|0001 set     [stack + 0],    ptr
+0004|0002 set     ptr,            [stack + 0]
+0005|0002 set     [stack + 2],    [ptr + 0]
+0006|0003 set     src,            2
+0007|0003 add     src,            stack
+0008|0004 mod     0,              1
+```
