@@ -22,6 +22,7 @@
     * [Syntax validation](https://github.com/ArnoVanDerVegt/wheel/wiki/Compiler#syntax-validation)
     * [Compiling](https://github.com/ArnoVanDerVegt/wheel/wiki/Compiler#compiling)
     * [Keyword compiler](https://github.com/ArnoVanDerVegt/wheel/wiki/Keyword-compiler)
+    * [Var expression](https://github.com/ArnoVanDerVegt/wheel/wiki/Var-expression)
     * [Optimization](https://github.com/ArnoVanDerVegt/wheel/wiki/Compiler#optimization)
   * [VM](https://github.com/ArnoVanDerVegt/wheel/wiki/VM)
     * [Data](https://github.com/ArnoVanDerVegt/wheel/wiki/VM#data)
