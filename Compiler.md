@@ -60,44 +60,12 @@ proc main()
     mod 0, 1
 end
 ```
-The unoptimized output of this code is:
-```
-0000|0000 set     [stack + 3],    719
-0001|0000 set     ptr,            stack
-0002|0000 add     ptr,            3
-0003|0000 set     [stack + 3],    [ptr + 0]
-0004|0000 set     ptr,            1
-0005|0000 add     ptr,            stack
-0006|0000 set     [ptr + 0],      [stack + 3]
-0007|0001 set     ptr,            1
-0008|0001 add     ptr,            stack
-0009|0001 set     [stack + 3],    ptr
-0010|0001 set     ptr,            0
-0011|0001 add     ptr,            stack
-0012|0001 set     [ptr + 0],      [stack + 3]
-0013|0002 set     ptr,            0
-0014|0002 add     ptr,            stack
-0015|0002 set     ptr,            [ptr + 0]
-0016|0002 set     [stack + 3],    [ptr + 0]
-0017|0002 set     ptr,            2
-0018|0002 add     ptr,            stack
-0019|0002 set     [ptr + 0],      [stack + 3]
-0020|0003 set     src,            2
-0021|0003 add     src,            stack
-0022|0004 mod     0,              
-```
-The same compiled code but optimized looks like this:
-```
-0000|0000 set     [stack + 1],    719
-0001|0001 set     ptr,            1
-0002|0001 add     ptr,            stack
-0003|0001 set     [stack + 0],    ptr
-0004|0002 set     ptr,            [stack + 0]
-0005|0002 set     [stack + 2],    [ptr + 0]
-0006|0003 set     src,            2
-0007|0003 add     src,            stack
-0008|0004 mod     0,              1
-```
+The unoptimized output of this code is:<br/>
+<img src="https://raw.githubusercontent.com/ArnoVanDerVegt/wheel/19cb2dfc676b10091697a863001148a378816e3b/images/gh/unoptimized.svg"/>
+
+The same compiled code but optimized looks like this:<br/>
+<img src="https://raw.githubusercontent.com/ArnoVanDerVegt/wheel/19cb2dfc676b10091697a863001148a378816e3b/images/gh/optimized.svg"/>
+
 The first number of each line is the command number, the second number is a block id. 
 Commands which have the same block id can be combined by the optimizer. 
 Commands which have a different block id will not be combined by the optimizer because it would result in
