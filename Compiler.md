@@ -48,23 +48,17 @@ The second pass generates code but only for the procedures which are actually ca
 The following piece of code is from a unit test. The number n1 is assigned a value, 
 the address of n1 is assigned to the pointer n. The value of n is assigned to n2, 
 this involves implicit [pointer](https://en.wikipedia.org/wiki/Pointer_(computer_programming)) dereferencing. 
-And in the last two lines the addr is called on n2 and the value is logged.
-```
-proc main()
-    number ^n
-    number n1, n2
-    n1 = 719
-    n = @n1
-    n2 = n
-    addr n2
-    mod 0, 1
-end
-```
+And in the last two lines the addr is called on n2 and the value is logged.<br/>
+
+<img src="https://raw.githubusercontent.com/ArnoVanDerVegt/wheel/main/images/gh/whlOptimize.svg"/><br/>
+
 The unoptimized output of this code is:<br/>
-<img src="https://raw.githubusercontent.com/ArnoVanDerVegt/wheel/19cb2dfc676b10091697a863001148a378816e3b/images/gh/unoptimized.svg"/>
+
+<img src="https://raw.githubusercontent.com/ArnoVanDerVegt/wheel/main/images/gh/unoptimized.svg"/><br/>
 
 The same compiled code but optimized looks like this:<br/>
-<img src="https://raw.githubusercontent.com/ArnoVanDerVegt/wheel/19cb2dfc676b10091697a863001148a378816e3b/images/gh/optimized.svg"/>
+
+<img src="https://raw.githubusercontent.com/ArnoVanDerVegt/wheel/main/images/gh/optimized.svg"/><br/>
 
 The first number of each line is the command number, the second number is a block id. 
 Commands which have the same block id can be combined by the optimizer. 
