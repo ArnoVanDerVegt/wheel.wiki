@@ -7,7 +7,7 @@ This can result in a number of include files, each of these include files are th
 
 The entry point for the preprocessor is the _processFile_ function:
 ```javascript
-preProcessor.processFile({filename: projectFilename, token: null}, 0, 0, this.filesProcessed.bind(this, 'Project name'));
+preProcessor.processFile({filename: projectFilename, token: null});
 ```
 
 ## Tokenizer
