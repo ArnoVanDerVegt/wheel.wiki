@@ -103,6 +103,48 @@ For _EV3_ devices, each layer represents either the primary device or for layers
 For _Powered Up_ devices, each layer represents a specific device which also has to be connected separately.
 The number of _Powered Up_ devices which can be connected is currently eight.
 
+When the state of a device changes then the device class emits a signal.
+
+NXT signals:
+
+| Class                 | Signal                      | Description                                          |
+| --------------------- | --------------------------- | ---------------------------------------------------- |
+| device/nxt/LayerState | NXT.Layer*.Motor.Changed*   | A motor position changed, layer 0-3, changed 0-2.    |
+| device/nxt/LayerState | NXT.Layer*.Sensor.Assigned* | A sensor type is detected, layer 0-3, assigned 0-3.  |
+| device/nxt/LayerState | NXT.Layer*.Sensor.Changed*  | A sensor value is detected, layer 0-3, changed 0-3.  |
+
+EV3 signals:
+
+| Class                 | Signal                      | Description                                        |
+| --------------------- | --------------------------- | -------------------------------------------------- |
+| device/ev3/LayerState | EV3.Layer*.Motor.Assigned*  | A motor is connected, layer 0-3, assigned 0-3.     |
+| device/ev3/LayerState | EV3.Layer*.Motor.Changed*   | A motor position changed, layer 0-3, changed 0-3.  |
+| device/ev3/LayerState | EV3.Layer*.Sensor.Assigned* | A sensor is connected, layer 0-3, assigned 0-3.    |
+| device/ev3/LayerState | EV3.Layer*.Sensor.Changed*  | A sensor value changed, layer 0-3, changed 0-3.    |
+
+Powered Up signals:
+
+| Class                       | Signal                      | Description                                                 |
+| --------------------------- | --------------------------- | ----------------------------------------------------------- |
+| device/poweredup/LayerState | PoweredUp.Layer*.Uuid       | The uuid value changed, layer 0-9.                          |
+| device/poweredup/LayerState | PoweredUp.Layer*.Type       | A device is detected, layer 0-9.                            |
+| device/poweredup/LayerState | PoweredUp.Layer*.Tilt       | The tilt value changed, layer 0-9.                          |
+| device/poweredup/LayerState | PoweredUp.Layer*.Button     | A button value changed, layer 0-9.                          |
+| device/poweredup/LayerState | PoweredUp.Layer*.Accel      | The acceleration value changed, layer 0-9.                  |
+| device/poweredup/LayerState | PoweredUp.Layer*.Assigned*  | A motor or sensor is connected, layer 0-9, assigned 0-3.    |
+| device/poweredup/LayerState | PoweredUp.Layer*.Changed*   | A motor or sensor value changed, layer 0-9, changed 0-3.    |
+
+Powered Up signals:
+
+| Class                   | Signal                  | Description                                               |
+| ----------------------- | ----------------------- | --------------------------------------------------------- |
+| device/spike/LayerState | Spike.Layer*.Gyro       | The gyro value changed, layer 0-3.                        |
+| device/spike/LayerState | Spike.Layer*.Accel      | The acceleration value changed, layer 0-3.                |
+| device/spike/LayerState | Spike.Layer*.Pos        | The position value changed, layer 0-3.                    |
+| device/spike/LayerState | Spike.Layer*.Button     | The button value changed, layer 0-3.                      |
+| device/spike/LayerState | Spike.Layer*.Assigned*  | A motor or sensor is connected, layer 0-9, assigned 0-3.  |
+| device/spike/LayerState | Spike.Layer*.Changed*   | A motor or sensor value changed, layer 0-9, changed 0-3.  |
+
 ### The backend
 The backend is accessed through a _data provider_. 
 A data provider is acquired by a call to the _getDataProvider_ function declared in the file 
