@@ -134,13 +134,14 @@ Powered Up signals:
 | device/poweredup/LayerState | PoweredUp.Layer*.Assigned*  | A motor or sensor is connected, layer 0-9, assigned 0-3.    |
 | device/poweredup/LayerState | PoweredUp.Layer*.Changed*   | A motor or sensor value changed, layer 0-9, changed 0-3.    |
 
-Powered Up signals:
+Spike signals:
 
 | Class                   | Signal                  | Description                                               |
 | ----------------------- | ----------------------- | --------------------------------------------------------- |
 | device/spike/LayerState | Spike.Layer*.Gyro       | The gyro value changed, layer 0-3.                        |
 | device/spike/LayerState | Spike.Layer*.Accel      | The acceleration value changed, layer 0-3.                |
 | device/spike/LayerState | Spike.Layer*.Pos        | The position value changed, layer 0-3.                    |
+| device/spike/LayerState | Spike.Layer*.Battery    | The battery level (0..100%), layer 0-3.                   |
 | device/spike/LayerState | Spike.Layer*.Button     | The button value changed, layer 0-3.                      |
 | device/spike/LayerState | Spike.Layer*.Assigned*  | A motor or sensor is connected, layer 0-9, assigned 0-3.  |
 | device/spike/LayerState | Spike.Layer*.Changed*   | A motor or sensor value changed, layer 0-9, changed 0-3.  |
